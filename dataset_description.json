@@ -1,0 +1,39 @@
+{
+  "Name": "Data from Intracortical recordings in human lateral occipital complex support the biased-competition model of spatial attention",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Michaël Vanhoyland"
+  ],
+  "HowToAcknowledge": "Cite the figshare dataset doi:10.6084/m9.figshare.32293278.v2 (Michaël Vanhoyland) and the associated article \"Intracortical recordings in human lateral occipital complex support the biased-competition model of spatial attention\".",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.6084/m9.figshare.32293278.v2"
+  ],
+  "EthicsApprovals": [
+    "Collected under the source study's approval; the figshare record does not state the committee (see the article associated with the record)"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://figshare.com/articles/dataset/32293278",
+      "DOI": "10.6084/m9.figshare.32293278.v2",
+      "Version": "figshare version 2 (2026-05-15T10:22:57Z)"
+    }
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "o5c_B_conv_nsx.py",
+      "Description": "Lossless repackaging of the Blackrock NSx files into BrainVision INT_16 (count x NSx resolution); NEV/CCF/log/nex5/mat/sbin originals in sourcedata/ with recording days set to 01. Code in code/."
+    }
+  ],
+  "Keywords": [
+    "lateral occipital complex",
+    "Utah array",
+    "intracortical",
+    "multi-unit activity",
+    "local field potential",
+    "spatial attention",
+    "biased competition"
+  ],
+  "Version": "1.0.0"
+}

@@ -1,0 +1,39 @@
+{
+  "TaskName": "attentioncontrol",
+  "SamplingFrequency": 1000.0,
+  "PowerLineFrequency": "n/a",
+  "SoftwareFilters": "n/a",
+  "iEEGReference": "n/a",
+  "RecordingDuration": 609.717,
+  "RecordingType": "continuous",
+  "Manufacturer": "Blackrock Neurotech",
+  "ECOGChannelCount": 0,
+  "SEEGChannelCount": 96,
+  "DBSChannelCount": 0,
+  "EEGChannelCount": 0,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "ManufacturersModelName": "NeuroPort / Cerebus NSP (NSx file label '1 kS/s')",
+  "TaskDescription": "Control task of the attention experiment (release file name 'attention_control_task')",
+  "Instructions": "n/a",
+  "InstitutionName": "n/a",
+  "ElectrodeManufacturer": "Blackrock Neurotech",
+  "ElectrodeManufacturersModelName": "Utah array (release description: 'arrays'; model not stated)",
+  "HardwareFilters": {
+    "NSx extended header": {
+      "highpass_Hz": [
+        0.0,
+        0.3
+      ],
+      "lowpass_Hz": [
+        0.0,
+        250.0
+      ]
+    }
+  },
+  "ElectricalStimulation": false,
+  "iEEGPlacementScheme": "Utah array(s) in lateral occipital complex (release title/description)"
+}

@@ -1,0 +1,14 @@
+{
+  "age": {
+    "Description": "not released"
+  },
+  "sex": {
+    "Description": "not released"
+  },
+  "group": {
+    "Description": "neurosurgical (epilepsy) patients implanted with Utah arrays; the release does not state the diagnosis explicitly beyond 'patients'"
+  },
+  "arrays": {
+    "Description": "Utah array label(s) of the release file names assigned to this participant, and how the assignment was made (recording time origins in the NSx headers)"
+  }
+}

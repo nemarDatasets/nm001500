@@ -1,0 +1,3 @@
+participant_id	age	sex	group	arrays
+sub-01	n/a	n/a	epilepsy	array A1 (recorded October 2021)
+sub-02	n/a	n/a	epilepsy	arrays A2 and A3 (recorded simultaneously, February 2022; two Utah arrays in the same patient)

@@ -1,0 +1,71 @@
+# Data from Intracortical recordings in human lateral occipital complex support the biased-competition model of spatial attention
+
+Intracortical recordings with Utah microelectrode arrays implanted in the human lateral occipital complex (LOC), released
+on figshare by Michaël Vanhoyland as "Data from Intracortical recordings in human lateral occipital complex support the biased-competition model of spatial attention" (doi:10.6084/m9.figshare.32293278.v2, CC BY 4.0). Release description: "This dataset contains the raw multi-unit recordings obtained from lateral occipital cortex in humans while patients performed an attention experiment.  .ns2 contains LFP sampled at 1000 Hz; .nev contains the spike-events sampled at -3SD of the signal ; .log contains the log file"
+
+## Content (8 recordings, 2.63 h, 2 participants)
+Each Blackrock NSx file is repackaged as one BrainVision recording (`INT_16`, value = count x resolution from the NSx extended
+header, so every sample is the original A/D count; `acq-<array>lfp` = 1 kS/s `.ns2` LFP stream, `acq-<array>raw` = 30 kS/s
+`.ns6` broadband stream). Channel names are the NSx labels prefixed by the array (`A1chan1..96`, `A2elec1..96`, `A3elec1..96`: the 96 array
+electrodes, typed SEEG because BIDS has no type for penetrating microelectrodes; `A?ainp2..4`: analog inputs, ADC, mV). Files with more than one NSx data packet (pause in
+the acquisition) are written back to back with a `New Segment` marker and a `Comment` marker giving each packet's NSx
+timestamp; no padding is inserted.
+  - `sub-01_task-attentionguitarleft_acq-A1lfp`: files/A1_attention_guitar_left.ns2 (1 kS/s, NSx 2.3), 99 ch, 1000 Hz, 17.0 min, 1 data packet(s)
+  - `sub-01_task-attentionguitarright_acq-A1lfp`: files/A1_attention_guitar_right.ns2 (1 kS/s, NSx 2.3), 99 ch, 1000 Hz, 19.1 min, 1 data packet(s)
+  - `sub-01_task-attentionkeyboardleft_acq-A1lfp`: files/A1_attention_keyboard_left.ns2 (1 kS/s, NSx 2.3), 99 ch, 1000 Hz, 15.0 min, 1 data packet(s)
+  - `sub-01_task-attentionkeyboardright_acq-A1lfp`: files/A1_attention_keyboard_right.ns2 (1 kS/s, NSx 2.3), 99 ch, 1000 Hz, 16.1 min, 1 data packet(s)
+  - `sub-02_task-attention_acq-A2lfp`: files/A2_attention.ns2 (1 kS/s, NSx 2.3), 99 ch, 1000 Hz, 35.2 min, 1 data packet(s)
+  - `sub-02_task-attentioncontrol_acq-A2lfp`: files/A2_attention_control_task.ns2 (1 kS/s, NSx 2.3), 99 ch, 1000 Hz, 10.2 min, 1 data packet(s)
+  - `sub-02_task-attention_acq-A3lfp`: files/A3_attention.ns2 (1 kS/s, NSx 2.3), 99 ch, 1000 Hz, 35.0 min, 1 data packet(s)
+  - `sub-02_task-attentioncontrol_acq-A3lfp`: files/A3_attention_control_task.ns2 (1 kS/s, NSx 2.3), 99 ch, 1000 Hz, 10.2 min, 1 data packet(s)
+
+Participants are defined from the array labels and the NSx time origins: sub-01 = array A1 (recorded October 2021); sub-02 = arrays A2 and A3 (recorded simultaneously, February 2022; two Utah arrays in the same patient).
+The release does not state the number of patients or any demographics. The array labels (A1, A2, A3) also occur in the
+denotes the same physical array, or the same patient, across releases: the labels may be per-patient numbering. Treat
+here A1 (sub-01) and A2/A3 (sub-02) have NSx time origins in different years (2021, 2022), so they are kept as two
+participants.
+
+## Localisation
+All arrays are in the lateral occipital complex (release title/description). No coordinates are released;
+`electrodes.tsv` lists the array electrodes with n/a coordinates and the array as `group`.
+
+Spike-event files `.nev` (threshold crossings, with waveforms), Cerebus configuration `.ccf`, task logs `.log`, and for the
+invariance release the Plexon `.nex5` sorted units, the `.mat` aligned data streams and the behaviour/analog `sbin` folders,
+copied byte for byte except that the recording DAY is set to 01 (NEV time-origin field; date strings in the text logs and
+CCF), following the redistribution's privacy rule (dates keep year and month). `code/conversion_report.json` lists every
+copied file with its source checksum and the number of date strings changed. The task logs come from the lab's experiment
+software ("nx3k"); trial events were not parsed into events.tsv (the log format is undocumented).
+
+## Provenance
+Converted by the ieeg-nemar-20261005 campaign (lane o5c-B) with `code/o5c_B_conv_nsx.py`; round-trip checks (MNE
+read-back vs NSx counts) are in `code/conversion_report.json`.
+
+## Correction (October 2026): recording days in the task logs and configuration files
+name in the compact form `yyyymmdd` (`data/<yyyymmdd>/patient_<yyyymmdd>_<hhmm>`, `'Date': '<yyyymmdd>'`), and the Blackrock
+`.ccf` configuration files store the date they were saved (`<Date>`), which the first date scrub did not change. In 16 text
+files, 172 such dates now have their day set to 01, like every other date of this dataset; year, month and time of day are kept.
+The stimulus-software version lines (`git version <commit> <date>`, a software build date that is the same for every
+participant) and the archive's publication dates are left as published. Recordings, `.nev` files and file names are unchanged
+(`code/cdate1024_fixdates.py`, `code/cdate1024_pats.py`).
+
+## Task-log photodiode times (checked Oct 2026)
+`PhotoEvents@<time>` (microseconds on the task computer's clock). For the four A1 runs of sub-01 every such line matches a
+distinct rising edge of the analog input `A1ainp2` of the recording within 0.6 ms after one linear clock fit (slope
+0.999994; attentionkeyboardleft 3153 of 3153 events, attentionkeyboardright 3399/3399, attentionguitarleft 3533/3533,
+attentionguitarright 3837/3837), so `A1ainp2` carries the photodiode and the log flash times are consistent with it. Trial
+events are still not parsed into events.tsv (the log format is undocumented); use `A1ainp2` for stimulus timing.
+
+## Citation and contact
+
+Michaël Vanhoyland. "Data from Intracortical recordings in human lateral occipital complex support the biased-competition model of spatial attention". https://doi.org/10.6084/m9.figshare.32293278.v2 (also at https://figshare.com/articles/dataset/32293278). This deposit is a preserving BIDS structure BIDS conversion of that release.
+
+## Licence and ethics status (2026-12-04)
+
+- Licence recorded for this deposit: CC-BY-4.0 (matching the CC-BY-4.0 licence stated by Figshare 32293278 v2).
+- Ethics approvals recorded in dataset_description.json: Collected under the source study's approval; the figshare record does not state the committee (see the article associated with the record).
+
+## At a glance
+
+- 2 participant(s); task(s): attention, attentioncontrol, attentionguitarleft, attentionguitarright, attentionkeyboardleft, attentionkeyboardright (conversion is preserving BIDS structure; details in Conversion below).
+
+## Conversion

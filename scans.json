@@ -1,0 +1,5 @@
+{
+  "acq_time": {
+    "Description": "NSx time origin (UTC per Blackrock) with the day set to 01 (privacy rule of this redistribution); hour:minute:second kept"
+  }
+}
