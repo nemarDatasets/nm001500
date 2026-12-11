@@ -1,0 +1,68 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Michaël Vanhoyland": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.32293278.v2",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001500",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001500",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Data from Intracortical recordings in human lateral occipital complex support the biased-competition model of spatial attention",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "resource_type_specific": "iEEG Dataset",
+  "sizes": [
+    "1.75 GB (17 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "Intracortical recordings from Utah microelectrode arrays implanted in the human lateral occipital complex while patients performed a spatial attention task. The dataset contains local field potentials (1 kS/s) and multi-unit spike events from 2 participants (3 arrays, 8 recordings, about 2.6 hours). It supports investigation of the biased-competition model of spatial attention. It is a BIDS conversion of a figshare release, with the original NEV, CCF and log files kept in sourcedata.",
+  "methods_description": "Recordings were made with Blackrock Utah microelectrode arrays (96 electrodes each) in the lateral occipital complex. LFP was sampled at 1 kS/s (.ns2) and spike events were detected at a -3 SD threshold (.nev). A photodiode analog input provides stimulus timing. Blackrock NSx files were losslessly repackaged as BrainVision INT_16 files.",
+  "keywords": [
+    {
+      "term": "intracortical recordings"
+    },
+    {
+      "term": "Utah array"
+    },
+    {
+      "term": "lateral occipital complex"
+    },
+    {
+      "term": "local field potential"
+    },
+    {
+      "term": "multi-unit activity"
+    },
+    {
+      "term": "spatial attention"
+    },
+    {
+      "term": "biased competition"
+    }
+  ],
+  "source_hash": "c42ee094c313018a2574b11be313297a853c24ec7781f2f84d54c59350de30de"
+}
