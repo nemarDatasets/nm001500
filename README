@@ -36,7 +36,6 @@ In the four A1 runs of `sub-01`, the analog input `A1ainp2` carries the photodio
 ## Conversion and files not bundled in this release
 
 - Converted to BIDS iEEG (`DatasetType`: `raw`) from the 8 upstream Blackrock `.ns2` (1000 Hz LFP) files into lossless BrainVision `INT_16` using `o5c_B_conv_nsx.py`. Recording dates in headers and `scans.tsv` have the day set to `01` (retaining year, month, and time of day).
-- No `sourcedata/` or `code/` directory is bundled in this release. Upstream `.ns2`, `.nev` (spike threshold crossings), `.ccf` (Cerebus configuration), and `.log` (task logs) files remain available from the source figshare record (`doi:10.6084/m9.figshare.32293278.v2`), and conversion scripts are not included in this deposit.
 - Automated quality-control summaries are provided under `derivatives/neuralreport/`.
 
 ## Citation and contact
