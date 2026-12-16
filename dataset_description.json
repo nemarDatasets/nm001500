@@ -23,7 +23,7 @@
   "GeneratedBy": [
     {
       "Name": "o5c_B_conv_nsx.py",
-      "Description": "Lossless repackaging of the Blackrock NSx files into BrainVision INT_16 (count x NSx resolution); NEV/CCF/log/nex5/mat/sbin originals in sourcedata/ with recording days set to 01. Code in code/."
+      "Description": "Lossless repackaging of the 8 Blackrock .ns2 LFP files (1000 Hz) into BrainVision INT_16 (count x NSx resolution); upstream auxiliary files and conversion scripts are not bundled in this BIDS release."
     }
   ],
   "Keywords": [
@@ -35,5 +35,5 @@
     "spatial attention",
     "biased competition"
   ],
-  "Version": "1.0.0"
+  "Version": "1.0.1"
 }
