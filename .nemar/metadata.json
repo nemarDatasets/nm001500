@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data from Intracortical recordings in human lateral occipital complex support the biased-competition model of spatial attention",
-  "description": "Intracortical recordings from Utah microelectrode arrays implanted in the human lateral occipital complex while two patients performed a spatial attention task. The dataset provides 1 kHz local field potential recordings (96 array electrodes and 3 analog input channels per recording) converted to BIDS iEEG format with BrainVision files. It supports investigation of the biased-competition model of spatial attention in human visual cortex.",
-  "methods_description": "Blackrock Utah array recordings (.ns2 LFP, 1000 Hz) were losslessly repackaged into BrainVision INT_16 files. Each recording has 96 array electrodes and 3 analog inputs. In sub-01, one analog input carries a photodiode signal for stimulus timing. Sub-01 had one array (A1) and sub-02 had two arrays (A2 and A3) recorded simultaneously.",
+  "description": "Intracortical recordings from Utah microelectrode arrays implanted in the human lateral occipital complex while two patients performed spatial attention tasks. The BIDS iEEG release contains eight 1 kHz local field potential recordings (96 array electrodes plus 3 analog input channels each), converted losslessly from Blackrock .ns2 files. The data support investigation of the biased-competition model of spatial attention.",
+  "methods_description": "Utah microelectrode arrays (96 electrodes each) were implanted in the lateral occipital complex of two patients: one with a single array and one with two arrays recorded simultaneously. Blackrock .ns2 LFP files sampled at 1000 Hz were repackaged into BrainVision INT_16 format. In the sub-01 runs, an analog input channel carries the photodiode signal for stimulus timing.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -11,30 +11,25 @@
   },
   "keywords": [
     {
-      "term": "intracortical recordings"
-    },
-    {
-      "term": "iEEG"
-    },
-    {
-      "term": "Utah array"
+      "term": "intracranial EEG"
     },
     {
       "term": "lateral occipital complex"
     },
     {
+      "term": "Utah array"
+    },
+    {
       "term": "local field potential"
+    },
+    {
+      "term": "multi-unit activity"
     },
     {
       "term": "spatial attention"
     },
     {
       "term": "biased competition"
-    },
-    {
-      "term": "Attention",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D001288"
     }
   ],
   "related_identifiers": [
@@ -72,5 +67,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "23f3f9fdc8cd6886d0223166046cbd04295deaf111d8b3f3b7e5c6001e314d57"
+  "source_hash": "22dfa52fb8f3b8cb86ba247bacb9ed2c74bcedaede3b5247de4c8548f2f6ed62"
 }
