@@ -4,9 +4,9 @@
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
   "Authors": [
-    "Micha\u00ebl Vanhoyland"
+    "Michaël Vanhoyland"
   ],
-  "HowToAcknowledge": "Cite the figshare dataset doi:10.6084/m9.figshare.32293278.v2 (Micha\u00ebl Vanhoyland) and the associated article \"Intracortical recordings in human lateral occipital complex support the biased-competition model of spatial attention\".",
+  "HowToAcknowledge": "Cite the figshare dataset doi:10.6084/m9.figshare.32293278.v2 (Michaël Vanhoyland) and the associated article \"Intracortical recordings in human lateral occipital complex support the biased-competition model of spatial attention\".",
   "ReferencesAndLinks": [
     "https://doi.org/10.6084/m9.figshare.32293278.v2"
   ],
@@ -35,5 +35,6 @@
     "spatial attention",
     "biased competition"
   ],
-  "Version": "1.0.2"
+  "Version": "1.0.2",
+  "DatasetDOI": "10.82901/nemar.nm001500"
 }
